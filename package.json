@@ -9,7 +9,7 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "test": "node --test agy-rtk/tests/*.test.mjs agy-codemap/tests/*.test.mjs agy-handoff/tests/*.test.mjs agy-terse/tests/*.test.mjs",
-    "test:unix": "node --test agy-rtk/tests/classifier.test.mjs agy-rtk/tests/clean-storage.test.mjs agy-rtk/tests/compressors.test.mjs agy-codemap/tests/*.test.mjs agy-handoff/tests/*.test.mjs agy-terse/tests/*.test.mjs"
+    "test": "node --test agy-rtk/tests agy-codemap/tests agy-handoff/tests agy-terse/tests",
+    "test:unix": "node --test agy-rtk/tests/classifier.test.mjs agy-rtk/tests/clean-storage.test.mjs agy-rtk/tests/compressors.test.mjs agy-codemap/tests agy-handoff/tests agy-terse/tests"
   }
 }
