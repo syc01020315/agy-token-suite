@@ -1,0 +1,15 @@
+{
+  "name": "agy-token-suite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency Node.js token-saving plugin suite for Google Antigravity (agy-rtk, agy-codemap, agy-handoff, agy-terse).",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test agy-rtk/tests/*.test.mjs agy-codemap/tests/*.test.mjs agy-handoff/tests/*.test.mjs agy-terse/tests/*.test.mjs",
+    "test:unix": "node --test agy-rtk/tests/classifier.test.mjs agy-rtk/tests/clean-storage.test.mjs agy-rtk/tests/compressors.test.mjs agy-codemap/tests/*.test.mjs agy-handoff/tests/*.test.mjs agy-terse/tests/*.test.mjs"
+  }
+}

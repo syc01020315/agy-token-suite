@@ -1,0 +1,13 @@
+{
+  "name": "agy-handoff",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "description": "Zero-API-cost Antigravity session handoff generator and context watermark checker.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

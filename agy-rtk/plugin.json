@@ -1,0 +1,14 @@
+{
+  "name": "agy-rtk",
+  "displayName": "AGY RTK — Windows 终端输出智能压缩插件",
+  "version": "1.0.0",
+  "author": "syc01020315",
+  "repository": "https://github.com/syc01020315/agy-token-suite",
+  "description": "零依赖纯 Node.js 的 Antigravity Windows 终端输出压缩插件：通过 PreToolUse Hook 无感压缩 git、pip、pytest、npm/tsc、长列表及多行 PowerShell 冗长输出，零 MCP 底座税、不破 Prefix Cache，原始全文自动落盘可随时反查。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "查看 agy-rtk 最近 7 天的终端压缩省流统计报表",
+    "测试某条 PowerShell 命令是否会被 agy-rtk 压缩以及命中哪个分类",
+    "暂停或恢复 agy-rtk 终端自动压缩，或清理历史原始日志缓存"
+  ]
+}

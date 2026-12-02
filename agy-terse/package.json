@@ -1,0 +1,13 @@
+{
+  "name": "agy-terse",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "description": "Zero-tax bilingual Output-Token minimizer skill and real transcript output measurement CLI for Antigravity.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

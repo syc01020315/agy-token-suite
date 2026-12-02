@@ -1,0 +1,14 @@
+{
+  "name": "agy-handoff",
+  "displayName": "AGY Handoff — 零 API 成本智能会话交接插件",
+  "version": "1.0.0",
+  "author": "syc01020315",
+  "repository": "https://github.com/syc01020315/agy-token-suite",
+  "description": "离线读取本机 Antigravity transcript.jsonl（0 额外模型费用），自动体检上下文水位并提炼当前目标、进度清单、改动文件与避坑记录，一键生成 <= 2.5 KB 的交接文档或接续提示词，助力新会话 1 轮无缝接盘。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "检查当前会话的上下文水位和累计 Token 消耗，评估是否需要交接新会话",
+    "为当前会话生成一份精简的接续 Prompt 并复制到剪贴板",
+    "列出最近的 Antigravity 会话并为指定会话导出 HANDOFF.md"
+  ]
+}

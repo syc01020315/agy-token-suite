@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="tsBg" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#tsBg)"/>
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <!-- Long bar trimmed to crisp short bar + lightning bolt -->
+  <rect x="30" y="38" width="68" height="9" rx="4.5" fill="#F5D0FE" fill-opacity="0.45"/>
+  <rect x="30" y="55" width="46" height="9" rx="4.5" fill="#F5D0FE" fill-opacity="0.72"/>
+  <rect x="30" y="72" width="28" height="11" rx="5.5" fill="#FFFFFF"/>
+  <path d="M84 52 L72 72 H82 L76 92 L96 66 H85 Z" fill="#FDE047"/>
+</svg>

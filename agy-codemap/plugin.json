@@ -1,0 +1,14 @@
+{
+  "name": "agy-codemap",
+  "displayName": "AGY Codemap — 零探索项目架构地图插件",
+  "version": "1.0.0",
+  "author": "syc01020315",
+  "repository": "https://github.com/syc01020315/agy-token-suite",
+  "description": "在 SessionStart 一次性注入不超过 1.8 KB 的精简项目架构地图（技术栈、入口、路由、数据表、核心模块与运行命令），并在文件改动后通过 PostToolUse 静默增量刷新缓存，零 MCP 底座税、不破 Prefix Cache。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "查看当前工作区的 agy-codemap 项目架构地图",
+    "强制重新扫描当前项目并更新架构地图缓存",
+    "将当前项目的架构地图导出为 CODEMAP.md"
+  ]
+}

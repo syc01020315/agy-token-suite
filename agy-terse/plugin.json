@@ -1,0 +1,14 @@
+{
+  "name": "agy-terse",
+  "displayName": "AGY Terse — 高单价输出 Token 极简模式插件",
+  "version": "1.0.0",
+  "author": "syc01020315",
+  "repository": "https://github.com/syc01020315/agy-token-suite",
+  "description": "零常驻开销的中英双语 Output Token 极简回复插件：按需开启 lite / terse / ultra 三档精简模式（严守代码、路径、命令与安全警告零省略），并附带离线 transcript.jsonl 输出 Token 均值统计与前后对比 CLI。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "开启 terse 极简输出模式，后面改代码和排错都按最省输出 Token 风格回复",
+    "统计当前会话的轮均 Output Token 与 P90 峰值",
+    "对比开启极简模式前后两次会话的轮均 Output Token 节省比例"
+  ]
+}
